@@ -10,7 +10,7 @@ A Machine Learning based web application that predicts the likelihood of diabete
 
 ## 🚀 Live Demo
 
-> *(Add your Render deployment link here after deployment.)*
+https://diabetes-prediction-app-blii.onrender.com/
 
 ---
 
